@@ -6,7 +6,7 @@
 
 Este repositório contém o projeto completo de Modelagem e Implementação de Banco de Dados para a **Livraria Sola Scriptura**, desenvolvido como Avaliação Final da disciplina de Banco de Dados.
 
-O projeto simula um e-commerce real de literatura reformada, com foco em integridade de dados, gestão de estoque (PCP) e relatórios gerenciais.
+O projeto simula um e-commerce real de literatura reformada, com foco em integridade de dados, gestão de estoque e relatórios gerenciais.
 
 ---
 
@@ -94,7 +94,7 @@ Consultas SQL avançadas para tomada de decisão estratégica:
 
 1.  **Curva A de Clientes:** Quem são os maiores compradores?
 2.  **Logística:** Mapeamento de vendas por Estado (UF).
-3.  **PCP (Estoque):** Produtos com nível crítico de reposição.
+3.  **(Estoque):** Produtos com nível crítico de reposição.
 4.  **Financeiro:** Ticket médio e faturamento por categoria.
 
 📄 **[Ver Relatórios e Consultas (PDF)](consulta.pdf)**
